@@ -1,6 +1,6 @@
 # FIFAWC_Bet
 
-Reader-friendly reference implementation for converting football betting odds into calibrated exact-score probabilities.
+Converts football betting odds into calibrated exact-score probabilities, applied to a FIFA World Cup prediction pool.
 
 ## Project purpose
 
@@ -16,11 +16,11 @@ This repository demonstrates two complementary workflows:
 
 ## Repository layout
 
-- `/home/runner/work/FIFAWC_Bet/FIFAWC_Bet/BetfairBayesianScoreline.py` – end-to-end scoreline modeling script.
-- `/home/runner/work/FIFAWC_Bet/FIFAWC_Bet/Method_Comparison.py` – standalone de-vig method comparison script.
-- `/home/runner/work/FIFAWC_Bet/FIFAWC_Bet/odds_devig.py` – shared de-vigging utilities used by both scripts.
-- `/home/runner/work/FIFAWC_Bet/FIFAWC_Bet/WorldCupPool.ipynb` – exploratory companion notebook.
-- `/home/runner/work/FIFAWC_Bet/FIFAWC_Bet/BetfairBayesianScoreline_grid.png` – generated score-grid visualization artifact.
+- `BetfairBayesianScoreline.py` – end-to-end scoreline modeling script.
+- `Method_Comparison.py` – standalone de-vig method comparison script.
+- `odds_devig.py` – shared de-vigging utilities used by both scripts.
+- `WorldCupPool.ipynb` – exploratory companion notebook.
+- `BetfairBayesianScoreline_grid.png` – generated score-grid visualization artifact.
 
 ## Prerequisites
 
@@ -30,7 +30,6 @@ This repository demonstrates two complementary workflows:
 ## Installation
 
 ```bash
-cd /home/runner/work/FIFAWC_Bet/FIFAWC_Bet
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -41,7 +40,6 @@ pip install -r requirements.txt
 ### 1) Full scoreline pipeline
 
 ```bash
-cd /home/runner/work/FIFAWC_Bet/FIFAWC_Bet
 python BetfairBayesianScoreline.py
 ```
 
@@ -52,7 +50,6 @@ Expected outputs:
 ### 2) De-vig method comparison
 
 ```bash
-cd /home/runner/work/FIFAWC_Bet/FIFAWC_Bet
 python Method_Comparison.py
 ```
 
@@ -71,6 +68,6 @@ Expected outputs:
 - Tail outcomes are represented with grouped buckets (home/draw/away) beyond explicit exact-score quotes.
 - Calibration quality depends on market consistency; contradictory market signals can force compromises.
 
-## Contributing
+## License
 
-See `CONTRIBUTING.md` for lightweight contribution and validation guidance.
+[MIT](LICENSE)
